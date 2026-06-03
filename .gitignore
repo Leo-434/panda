@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+build/
+dist/
+
+# Virtual env / uv
+.venv/
+.env
+.uv/
+
+# IDE
+.vscode/
+.idea/
+
+# Project state (runtime artifacts; not source)
+.tasks/
+.worktrees/
+.mailboxes/
+.transcripts/
+.task_outputs/
+.checkpoints/
+.scheduled_tasks.json
+.memory/*.md
+!.memory/.gitkeep
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+
+.env
+
+.claude/
+.memory/
+.pytest_cache/
+
+docs/
+tests/
+code.py
+Test/
+
+node_modules/
+mcp_servers/
